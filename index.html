@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco Savvy Guardians - Sustainable Future Starts Here</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            200: '#bbf7d0',
+                            300: '#86efac',
+                            400: '#4ade80',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            800: '#166534',
+                            900: '#14532d',
+                        },
+                        secondary: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            200: '#bae6fd',
+                            300: '#7dd3fc',
+                            400: '#38bdf8',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Montserrat', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, rgba(34, 197, 94, 0.1) 0%, rgba(14, 165, 233, 0.1) 100%);
+        }
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .floating-btn {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <div class="h-10 w-10 rounded-full bg-primary-500 flex items-center justify-center">
+                            <i data-feather="globe" class="text-white"></i>
+                        </div>
+                        <span class="ml-2 text-xl font-bold text-gray-800">Eco Savvy</span>
+                    </div>
+                    <div class="hidden sm:ml-6 sm:flex sm:space-x-8">
+                        <a href="#" class="border-primary-500 text-gray-900 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Home</a>
+                        <a href="#impact" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Impact</a>
+                        <a href="#solutions" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Solutions</a>
+                        <a href="#tips" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Tips</a>
+                        <a href="#contact" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Contact</a>
+                    </div>
+                </div>
+                <div class="-mr-2 flex items-center sm:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary-500" aria-controls="mobile-menu" aria-expanded="false">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div id="vanta-globe" class="hero-bg min-h-screen flex items-center justify-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
+                Protect Our <span class="text-primary-600">Planet</span><br>Start With <span class="text-secondary-600">You</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+                Join millions of eco-conscious individuals making a difference every day. Learn how small changes can create a big impact.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#impact" class="px-8 py-3 bg-primary-500 hover:bg-primary-600 text-white font-medium rounded-lg shadow-md transition duration-300">Learn the Impact</a>
+                <a href="#tips" class="px-8 py-3 bg-white hover:bg-gray-50 text-primary-500 font-medium rounded-lg shadow-md border border-primary-500 transition duration-300">Take Action</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Impact Section -->
+    <section id="impact" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Environmental Impact</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Our planet faces unprecedented challenges. Understanding them is the first step toward change.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Global Warming Card -->
+                <div class="stat-card bg-white p-6 rounded-xl shadow-md transition duration-300">
+                    <div class="h-12 w-12 rounded-full bg-red-100 flex items-center justify-center mb-4">
+                        <i data-feather="thermometer" class="text-red-500"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Global Warming</h3>
+                    <p class="text-gray-600 mb-4">Earth's temperature has risen by 1.1°C since the late 19th century, primarily due to human activities.</p>
+                    <div class="mt-4">
+                        <span class="text-3xl font-bold text-primary-500">+1.1°C</span>
+                        <p class="text-sm text-gray-500">Temperature increase since 1880</p>
+                    </div>
+                </div>
+
+                <!-- Plastic Pollution Card -->
+                <div class="stat-card bg-white p-6 rounded-xl shadow-md transition duration-300">
+                    <div class="h-12 w-12 rounded-full bg-blue-100 flex items-center justify-center mb-4">
+                        <i data-feather="trash-2" class="text-blue-500"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Plastic Pollution</h3>
+                    <p class="text-gray-600 mb-4">8 million tons of plastic enter our oceans every year, threatening marine life and ecosystems.</p>
+                    <div class="mt-4">
+                        <span class="text-3xl font-bold text-primary-500">8M</span>
+                        <p class="text-sm text-gray-500">Tons of plastic yearly</p>
+                    </div>
+                </div>
+
+                <!-- Deforestation Card -->
+                <div class="stat-card bg-white p-6 rounded-xl shadow-md transition duration-300">
+                    <div class="h-12 w-12 rounded-full bg-green-100 flex items-center justify-center mb-4">
+                        <i data-feather="tree" class="text-green-500"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Deforestation</h3>
+                    <p class="text-gray-600 mb-4">10 million hectares of forest are destroyed annually - equivalent to 27 soccer fields every minute.</p>
+                    <div class="mt-4">
+                        <span class="text-3xl font-bold text-primary-500">10M</span>
+                        <p class="text-sm text-gray-500">Hectares lost annually</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Sustainable Solutions</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Discover how we can work together to reverse environmental damage.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="mb-8">
+                        <div class="flex items-center mb-3">
+                            <div class="h-10 w-10 rounded-full bg-primary-100 flex items-center justify-center mr-4">
+                                <i data-feather="sun" class="text-primary-500"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900">Renewable Energy</h3>
+                        </div>
+                        <p class="text-gray-600 ml-14">Switching to solar, wind, and hydro power can reduce carbon emissions by up to 80% compared to fossil fuels.</p>
+                    </div>
+
+                    <div class="mb-8">
+                        <div class="flex items-center mb-3">
+                            <div class="h-10 w-10 rounded-full bg-green-100 flex items-center justify-center mr-4">
+                                <i data-feather="repeat" class="text-green-500"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900">Circular Economy</h3>
+                        </div>
+                        <p class="text-gray-600 ml-14">Redesigning products for reuse and recycling could eliminate 45% of global CO2 emissions from material production.</p>
+                    </div>
+
+                    <div>
+                        <div class="flex items-center mb-3">
+                            <div class="h-10 w-10 rounded-full bg-blue-100 flex items-center justify-center mr-4">
+                                <i data-feather="shield" class="text-blue-500"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900">Conservation</h3>
+                        </div>
+                        <p class="text-gray-600 ml-14">Protecting 30% of Earth's land and oceans by 2030 could prevent mass extinctions and help regulate climate.</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-xl">
+                    <div class="aspect-w-16 aspect-h-9 rounded-lg overflow-hidden">
+                        <img src="http://static.photos/nature/1200x630/42" alt="Sustainable solutions" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips Section -->
+    <section id="tips" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">10 Actionable Tips</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Small changes in your daily routine can make a big difference.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-6">
+                <!-- Tip 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition duration-300">
+                    <div class="h-10 w-10 rounded-full bg-primary-100 flex items-center justify-center mb-4">
+                        <span class="text-primary-500 font-bold">1</span>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">Reduce Plastic</h3>
+                    <p class="text-sm text-gray-600">Use reusable bags, bottles, and containers to cut plastic waste.</p>
+                </div>
+
+                <!-- Tip 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition duration-300">
+                    <div class="h-10 w-10 rounded-full bg-green-100 flex items-center justify-center mb-4">
+                        <span class="text-green-500 font-bold">2</span>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">Eat Local</h3>
+                    <p class="text-sm text-gray-600">Support local farmers to reduce food transportation emissions.</p>
+                </div>
+
+                <!-- Tip 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition duration-300">
+                    <div class="h-10 w-10 rounded-full bg-yellow-100 flex items-center justify-center mb-4">
+                        <span class="text-yellow-500 font-bold">3</span>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">Energy Saving</h3>
+                    <p class="text-sm text-gray-600">Switch to LED bulbs and energy-efficient appliances.</p>
+                </div>
+
+                <!-- Tip 4 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition duration-300">
+                    <div class="h-10 w-10 rounded-full bg-blue-100 flex items-center justify-center mb-4">
+                        <span class="text-blue-500 font-bold">4</span>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">Public Transport</h3>
+                    <p class="text-sm text-gray-600">Reduce carbon footprint by using buses, trains, or biking.</p>
+                </div>
+
+                <!-- Tip 5 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition duration-300">
+                    <div class="h-10 w-10 rounded-full bg-purple-100 flex items-center justify-center mb-4">
+                        <span class="text-purple-500 font-bold">5</span>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">Water Wise</h3>
+                    <p class="text-sm text-gray-600">Fix leaks and install low-flow fixtures to conserve water.</p>
+                </div>
+
+                <!-- Tip 6 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition duration-300 lg:col-span-2">
+                    <div class="h-10 w-10 rounded-full bg-red-100 flex items-center justify-center mb-4">
+                        <span class="text-red-500 font-bold">6</span>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">Meatless Mondays</h3>
+                    <p class="text-sm text-gray-600">Going vegetarian once a week can save 133 gallons of water.</p>
+                </div>
+
+                <!-- Tip 7 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition duration-300 lg:col-span-3">
+                    <div class="h-10 w-10 rounded-full bg-indigo-100 flex items-center justify-center mb-4">
+                        <span class="text-indigo-500 font-bold">7</span>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">Digital Documents</h3>
+                    <p class="text-sm text-gray-600">Opt for electronic bills and documents to reduce paper waste.</p>
+                </div>
+
+                <!-- Tip 8 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition duration-300">
+                    <div class="h-10 w-10 rounded-full bg-pink-100 flex items-center justify-center mb-4">
+                        <span class="text-pink-500 font-bold">8</span>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">Compost</h3>
+                    <p class="text-sm text-gray-600">Turn food scraps into nutrient-rich soil for your garden.</p>
+                </div>
+
+                <!-- Tip 9 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition duration-300">
+                    <div class="h-10 w-10 rounded-full bg-teal-100 flex items-center justify-center mb-4">
+                        <span class="text-teal-500 font-bold">9</span>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">Cloth Over Paper</h3>
+                    <p class="text-sm text-gray-600">Use cloth napkins and towels instead of disposable paper products.</p>
+                </div>
+
+                <!-- Tip 10 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition duration-300">
+                    <div class="h-10 w-10 rounded-full bg-orange-100 flex items-center justify-center mb-4">
+                        <span class="text-orange-500 font-bold">10</span>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">Educate Others</h3>
+                    <p class="text-sm text-gray-600">Share your knowledge and inspire friends to join the movement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+<section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Educational Resources</h2>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">Deepen your understanding with these carefully selected materials.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-md transition duration-300">
+                <div class="aspect-w-16 aspect-h-9">
+                    <img src="./imagenes/arbol.jpg" alt="Documentary" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center mb-3">
+                        <div class="h-8 w-8 rounded-full bg-primary-100 flex items-center justify-center mr-3">
+                            <i data-feather="film" class="text-primary-500 h-4 w-4"></i>
+                        </div>
+                        <span class="text-sm font-medium text-gray-500">Documentary</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Our Planet</h3>
+                    <p class="text-gray-600 mb-4">documentales que sencivilizan al publico</p>
+                    <a href="#" class="text-primary-500 font-medium inline-flex items-center">
+                        Watch now
+                        <i data-feather="arrow-right" class="ml-1 h-4 w-4"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-md transition duration-300">
+                <div class="aspect-w-16 aspect-h-9">
+                    <img src="./imagenes/1.jpg" alt="Article" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center mb-3">
+                        <div class="h-8 w-8 rounded-full bg-green-100 flex items-center justify-center mr-3">
+                            <i data-feather="book" class="text-green-500 h-4 w-4"></i>
+                        </div>
+                        <span class="text-sm font-medium text-gray-500">Scientific Article</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Plastic in Our Oceans</h3>
+                    <p class="text-gray-600 mb-4">Comprehensive study on plastic pollution and its effects on marine ecosystems.</p>
+                    <a href="#" class="text-primary-500 font-medium inline-flex items-center">
+                        Read study
+                        <i data-feather="arrow-right" class="ml-1 h-4 w-4"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-md transition duration-300">
+                <div class="aspect-w-16 aspect-h-9">
+                    <img src="./imagenes/2.jpg" alt="Organization" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center mb-3">
+                        <div class="h-8 w-8 rounded-full bg-blue-100 flex items-center justify-center mr-3">
+                            <i data-feather="globe" class="text-blue-500 h-4 w-4"></i>
+                        </div>
+                        <span class="text-sm font-medium text-gray-500">Organization</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">WWF Conservation</h3>
+                    <p class="text-gray-600 mb-4">World Wildlife Fund's initiatives to protect endangered species and habitats.</p>
+                    <a href="#" class="text-primary-500 font-medium inline-flex items-center">
+                        Visit site
+                        <i data-feather="arrow-right" class="ml-1 h-4 w-4"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-md transition duration-300">
+                <div class="aspect-w-16 aspect-h-9">
+                    <img src="./imagenes/4.jpg" alt="Podcast" class="w-full h-full object-cover"> 
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center mb-3">
+                        <div class="h-8 w-8 rounded-full bg-yellow-100 flex items-center justify-center mr-3">
+                            <i data-feather="mic" class="text-yellow-500 h-4 w-4"></i> 
+                        </div>
+                        <span class="text-sm font-medium text-gray-500">Podcast</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Climate Solutions</h3>
+                    <p class="text-gray-600 mb-4">Weekly podcast on innovative technologies to combat global warming.</p>
+                    <a href="#" class="text-primary-500 font-medium inline-flex items-center">
+                        Listen now
+                        <i data-feather="arrow-right" class="ml-1 h-4 w-4"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-md transition duration-300">
+                <div class="aspect-w-16 aspect-h-9">
+                    <img src="./imagenes/5.jpg" alt="Infographic" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center mb-3">
+                        <div class="h-8 w-8 rounded-full bg-red-100 flex items-center justify-center mr-3">
+                            <i data-feather="pie-chart" class="text-red-500 h-4 w-4"></i> 
+                        </div>
+                        <span class="text-sm font-medium text-gray-500">Infographic</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Water Footprint Guide</h3>
+                    <p class="text-gray-600 mb-4">Visual data on water consumption in daily products and lifestyle changes.</p>
+                    <a href="#" class="text-primary-500 font-medium inline-flex items-center">
+                        View guide
+                        <i data-feather="arrow-right" class="ml-1 h-4 w-4"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-md transition duration-300">
+                <div class="aspect-w-16 aspect-h-9">
+                    <img src="./imagenes/6.jpg" alt="Course" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center mb-3">
+                        <div class="h-8 w-8 rounded-full bg-indigo-100 flex items-center justify-center mr-3">
+                            <i data-feather="award" class="text-indigo-500 h-4 w-4"></i> 
+                        </div>
+                        <span class="text-sm font-medium text-gray-500">Online Course</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Sustainable Living</h3>
+                    <p class="text-gray-600 mb-4">A free introductory course on eco-friendly practices for home and work.</p>
+                    <a href="#" class="text-primary-500 font-medium inline-flex items-center">
+                        Start learning
+                        <i data-feather="arrow-right" class="ml-1 h-4 w-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-primary-700 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6">Join the Movement</h2>
+                    <p class="text-lg mb-8">Have questions about sustainability or want to get involved? We'd love to hear from you.</p>
+                    
+                    <div class="flex items-center mb-6">
+                        <div class="h-12 w-12 rounded-full bg-primary-600 flex items-center justify-center mr-4">
+                            <i data-feather="mail" class="text-white"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm font-medium text-primary-200">Email us at</p>
+                            <p class="font-medium">contact@ecosavvy.org</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center">
+                        <div class="h-12 w-12 rounded-full bg-primary-600 flex items-center justify-center mr-4">
+                            <i data-feather="phone" class="text-white"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm font-medium text-primary-200">Call us</p>
+                            <p class="font-medium">+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <form>
+                        <div class="mb-6">
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-primary-500 focus:border-primary-500" placeholder="Your name">
+                        </div>
+                        <div class="mb-6">
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-primary-500 focus:border-primary-500" placeholder="your@email.com">
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-primary-500 focus:border-primary-500" placeholder="Your message"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-primary-600 hover:bg-primary-700 text-white font-medium py-2 px-4 rounded-md transition duration-300">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="h-8 w-8 rounded-full bg-primary-500 flex items-center justify-center mr-2">
+                            <i data-feather="globe" class="text-white h-4 w-4"></i>
+                        </div>
+                        <span class="text-xl font-bold">Eco Savvy</span>
+                    </div>
+                    <p class="text-gray-400 mb-4">Empowering individuals to create a sustainable future through education and action.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i data-feather="facebook"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i data-feather="twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i data-feather="instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i data-feather="youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Home</a></li>
+                        <li><a href="#impact" class="text-gray-400 hover:text-white transition duration-300">Impact</a></li>
+                        <li><a href="#solutions" class="text-gray-400 hover:text-white transition duration-300">Solutions</a></li>
+                        <li><a href="#tips" class="text-gray-400 hover:text-white transition duration-300">Tips</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition duration-300">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Resources</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Blog</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Research</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">FAQs</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Newsletter</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Newsletter</h3>
+                    <p class="text-gray-400 mb-4">Subscribe to get updates on sustainability tips and eco-friendly living.</p>
+                    <form class="flex">
+                        <input type="email" placeholder="Your email" class="px-4 py-2 w-full rounded-l-md focus:outline-none text-gray-900">
+                        <button type="submit" class="bg-primary-500 hover:bg-primary-600 px-4 py-2 rounded-r-md transition duration-300">
+                            <i data-feather="send" class="h-4 w-4"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm mb-4 md:mb-0">© 2023 Eco Savvy. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition duration-300">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition duration-300">Terms of Service</a>
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition duration-300">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/3208052361" class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-lg floating-btn transition duration-300 z-50">
+        <i data-feather="message-circle" class="h-6 w-6"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script>
+        VANTA.GLOBE({
+            el: "#vanta-globe",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0x22c55e,
+            backgroundColor: 0xf8fafc,
+            size: 0.8
+        });
+
+        feather.replace();
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
